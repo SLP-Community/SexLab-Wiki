@@ -74,6 +74,21 @@ Common issues and their solutions for SexLab P+.
    - Total animation count should not exceed skyrim's engine limit of 65,534 (2^16-2)
    - Include the default (20k), OAR, and FNIS/Pandora registered animations in your count
 
+### Settings not saved
+
+**Symptoms:** Settings are not preserved between game sessions
+
+**Solutions:**
+
+1. **Vortex Users should create the below directories and stage them**
+   - SKSE\Sexlab\UserData
+   - SKSE\Sexlab\UserData\Scenes
+   - SKSE\Sexlab\UserData\Expressions
+   - SKSE\Sexlab\Voice\Voices
+
+2. **Vortex users may need to create the settings file manually**
+   - SKSE\Sexlab\Settings.yaml
+
 ---
 
 ## Runtime Issues
